@@ -2,7 +2,7 @@
 ! License: https://raw.githubusercontent.com/green1052/GreenList/refs/heads/master/LICENSE
 ! Title: GreenList
 ! Expires: 1 days
-! Version: 2026.08.15
+! Version: 2026.08.24
 
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##body:style(width: 100vw !important; height: 100vh !important;)
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##.player_content:style(width: 100vw !important; height: 100vh !important;)
@@ -26,6 +26,9 @@ kimyoung.co.kr##+js(set, console.clear, noopFunc)
 comcbt.com##center:has(> div > a[href="https://cafe.naver.com/goodpapacbt/15212"])
 comcbt.com##div:has(> font:has-text(밀양금성컴퓨터학원))
 comcbt.com###gscomad
+arca.live##.together-frame
+||arca.live/together-frame/b/*
+arca.live##.together-side-area:style(width: 250px !important)
 arca.live##.notice:has(.col-id:has-text(광고))
 m.dcinside.com##body:style(font-family: "Pretendard" !important)
 ||gpp.krafton.io/game-telemetry
