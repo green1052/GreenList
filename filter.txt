@@ -30,7 +30,6 @@ comcbt.com###gscomad
 arca.live##.together-frame
 ||arca.live/together-frame/b/*
 arca.live##.together-side-area:style(width: 250px !important)
-arca.live##.notice:has(.col-id:has-text(광고))
 m.dcinside.com##body:style(font-family: "Pretendard" !important)
 ||gpp.krafton.io/game-telemetry
 litt.ly##div:has(> a[href*="www.placea.co.kr"])
