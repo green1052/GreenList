@@ -4,6 +4,7 @@
 ! Expires: 1 days
 ! Version: 2026.08.24
 
+chatgpt.com##div:has(> div[data-testid=thread-disclaimer])
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##body:style(width: 100vw !important; height: 100vh !important;)
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##.player_content:style(width: 100vw !important; height: 100vh !important;)
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##.right_sidebar:style(display: contents !important;)
