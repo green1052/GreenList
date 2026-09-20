@@ -2,7 +2,7 @@
 ! License: https://raw.githubusercontent.com/green1052/GreenList/refs/heads/master/LICENSE
 ! Title: GreenList
 ! Expires: 1 days
-! Version: 2026.08.24
+! Version: 2026.09.20
 
 chatgpt.com##div:has(> div[data-testid=thread-disclaimer])
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##body:style(width: 100vw !important; height: 100vh !important;)
@@ -104,3 +104,4 @@ dcinside.com##+js(set, blockedState, 0)
 m.dcinside.com##+js(set, setViewCount, noopFunc)
 m.dcinside.com##+js(set, election_alert, noopFunc)
 m.dcinside.com##+js(set, checkAdblockOncePerDay, noopFunc)
+dcinside.com##+js(set, rtb_show, noopFunc)
