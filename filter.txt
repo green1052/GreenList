@@ -2,7 +2,7 @@
 ! License: https://raw.githubusercontent.com/green1052/GreenList/refs/heads/master/LICENSE
 ! Title: GreenList
 ! Expires: 1 days
-! Version: 2026.09.20
+! Version: 2026.12.02
 
 chatgpt.com##div:has(> div[data-testid=thread-disclaimer])
 [$domain=/kimyoung\.co\.kr\/PlayerN/]##body:style(width: 100vw !important; height: 100vh !important;)
@@ -73,8 +73,11 @@ novelpia.com##+js(remove-cookie, REF_DATA, when, scroll)
 ||gall.dcinside.com/_js/autozzal.js
 ||gall.dcinside.com/_js/image_comment.js
 ||gall.dcinside.com/manifest.json
+||gall.dcinside.com/_js/ad_audit.js
+||gall.dcinside.com/dcad/ad_audit_log
 ||nstatic.dcinside.com/dc/test/w/moveimg/moveimg.png
 ||nstatic.dcinside.com/dc/w/images/moveimg.png
+||t1.kakaocdn.net/kas/static/ba.min.js$domain=dcinside.com
 dcinside.com###gaejukimg
 dcinside.com##.img_comment_toggle
 dcinside.com###pop_bg
