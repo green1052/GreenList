@@ -29,6 +29,6 @@ op.gg##+js(trusted-set-cookie, NEXT_LOCALE, ko)
 login.11st.co.kr#@#.c-sns
 wakatime.com##.swing-down-alert:has(h4:has-text(Unlock Premium Features))
 naver.com##+js(set-cookie, NSCS, 2)
-||zoot.plus/ad_leidian.webp
-zoot.plus##a:has(> img[src="/ad_leidian.webp"])
+||prts.plus/ad_mirrorchyan.webp.webp
+prts.plus##a:has(> img[src="/ad_mirrorchyan.webp"])
 ||arca.live/static/assets/js/adult.min.js
