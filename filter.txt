@@ -2,27 +2,10 @@
 ! License: https://raw.githubusercontent.com/green1052/GreenList/refs/heads/master/LICENSE
 ! Title: GreenList
 ! Expires: 1 days
-! Version: 2026.12.02
+! Version: 2026.12.26
 
 chatgpt.com##div:has(> div[data-testid=thread-disclaimer])
-[$domain=/kimyoung\.co\.kr\/PlayerN/]##body:style(width: 100vw !important; height: 100vh !important;)
-[$domain=/kimyoung\.co\.kr\/PlayerN/]##.player_content:style(width: 100vw !important; height: 100vh !important;)
-[$domain=/kimyoung\.co\.kr\/PlayerN/]##.right_sidebar:style(display: contents !important;)
-[$domain=/kimyoung\.co\.kr\/PlayerN/]##.video_screen:style(min-height: calc(100vh - 300px) !important;)
-kimyoung.co.kr##.half_top_bn
-kimyoung.co.kr##.bottomBn
-kimyoung.co.kr###layer_20220811
-kimyoung.co.kr###banner_float241112
-||img.kimyoung.co.kr/banner_new/offmain/topBnr_260602_01.png^
-||img.kimyoung.co.kr/banner_new/sub/star_flt_220810.png^
 ||v.kr.kollus.com/err^
-kimyoung.co.kr##.wrap div[id^=aside2023]:style(position: fixed !important)
-||kimyoung.co.kr/common/js/dragno.js^
-kimyoung.co.kr##.bottom_bn2026052201
-||img.kimyoung.co.kr/banner_new/sub/bottomBnr_260607_01.jpg^
-||t1.kakaocdn.net/kakaomapweb/roughmap/place/prod/207038f2_1774248312945/roughmapLander.js^$domain=kimyoung.co.kr
-||cdn.channel.io^$domain=kimyoung.co.kr
-kimyoung.co.kr##+js(set, console.clear, noopFunc)
 ||whoas.xyz/live/track.js
 comcbt.com##center:has(> div > a[href="https://cafe.naver.com/goodpapacbt/15212"])
 comcbt.com##div:has(> font:has-text(밀양금성컴퓨터학원))
