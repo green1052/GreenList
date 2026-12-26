@@ -29,64 +29,6 @@ op.gg##+js(trusted-set-cookie, NEXT_LOCALE, ko)
 login.11st.co.kr#@#.c-sns
 wakatime.com##.swing-down-alert:has(h4:has-text(Unlock Premium Features))
 naver.com##+js(set-cookie, NSCS, 2)
-@@*$removeparam=NaPm,from=msearch.shopping.naver.com|search.shopping.naver.com
 ||zoot.plus/ad_leidian.webp
 zoot.plus##a:has(> img[src="/ad_leidian.webp"])
-novelpia.com##+js(remove-cookie, REF_DATA, when, scroll)
-||novelpia.com/js/jdetects.min.js
 ||arca.live/static/assets/js/adult.min.js
-||dctrend.ai^
-||dccdn11.dcinside.co.kr^
-||cdn.trend.rankify.best/dctrend/
-||cdn.inappnews.net^
-||gall.dcinside.com/_js/survey.js
-||www.dcinside.com/_js/realtime_best.js
-||www.dcinside.com/_js/click_log.js
-||json2.dcinside.com/json1/notice.php
-||json2.dcinside.com/json1/migallmain/migallery_new.php
-||json2.dcinside.com/json1/prgallmain/prgallery_new.php
-||json.dcinside.com/json1/rolling_gallery.php
-||nstatic.dcinside.com/dc/w/js/html5shiv.min.js
-||gall.dcinside.com/_js/html5shiv.min.js
-||gall.dcinside.com/_js/cross_domain.js
-||gall.dcinside.com/_js/user_block.js
-||gall.dcinside.com/_js/fcm/app.js
-||gall.dcinside.com/_js/spoiler.js
-||gall.dcinside.com/_js/autozzal.js
-||gall.dcinside.com/_js/image_comment.js
-||gall.dcinside.com/manifest.json
-||gall.dcinside.com/_js/ad_audit.js
-||gall.dcinside.com/dcad/ad_audit_log
-||nstatic.dcinside.com/dc/test/w/moveimg/moveimg.png
-||nstatic.dcinside.com/dc/w/images/moveimg.png
-||t1.kakaocdn.net/kas/static/ba.min.js$domain=dcinside.com
-dcinside.com###gaejukimg
-dcinside.com##.img_comment_toggle
-dcinside.com###pop_bg
-dcinside.com##.closure-lightpop
-dcinside.com###opt_use_pop_bg
-dcinside.com###opt_use_pop
-dcinside.com##.r_timebest
-dcinside.com##.r_dcmedia
-dcinside.com##.trend
-dcinside.com##.dcmedia
-dcinside.com##.news_con
-dcinside.com##.r_only_daum
-dcinside.com##.r_recommend
-dcinside.com##.gall_exposure
-dcinside.com##.news_result
-dcinside.com##.gaejukimg
-m.dcinside.com###app_down_pop
-dcinside.com##+js(set, gall_content_count, noopFunc)
-dcinside.com##+js(set, recomAjax, noopFunc)
-dcinside.com##+js(set, newsAjax, noopFunc)
-dcinside.com##+js(set, trendAjax, noopFunc)
-dcinside.com##+js(set, mediaAjax, noopFunc)
-dcinside.com##+js(set, issueAjax, noopFunc)
-dcinside.com##+js(set, mixNewsMediaAjax, noopFunc)
-dcinside.com##+js(acis, adBlockDetection)
-dcinside.com##+js(set, blockedState, 0)
-m.dcinside.com##+js(set, setViewCount, noopFunc)
-m.dcinside.com##+js(set, election_alert, noopFunc)
-m.dcinside.com##+js(set, checkAdblockOncePerDay, noopFunc)
-dcinside.com##+js(set, rtb_show, noopFunc)
