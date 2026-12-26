@@ -17,3 +17,14 @@ prts.plus##a:has(> img[src="/ad_mirrorchyan.webp"])
 arca.live##.together-frame
 ||arca.live/together-frame/b/*
 arca.live##.together-side-area:style(width: 250px !important)
+m.dcinside.com##+js(set, election_pop, noopFunc)
+m.dcinside.com##+js(set, setViewCount, noopFunc)
+m.dcinside.com##+js(set, realname_confirm, noopFunc)
+m.dcinside.com##body:style(font-family: "Pretendard" !important)
+||gall.dcinside.com/_js/dcadlog.js
+||gall.dcinside.com/_js/ad_audit.js
+||gall.dcinside.com/_js/dcads.js
+||m.dcinside.com/js/dcadlog.js
+||m.dcinside.com/js/dcads.js
+||m.dcinside.com/js/kakao.min.js
+||t1.kakaocdn.net/kas/static/ba.min.js$domain=dcinside.com
