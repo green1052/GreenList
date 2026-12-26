@@ -4,7 +4,6 @@
 ! Expires: 1 days
 ! Version: 2026.12.26
 
-chatgpt.com##div:has(> div[data-testid=thread-disclaimer])
 ||v.kr.kollus.com/err^
 ||whoas.xyz/live/track.js
 comcbt.com##center:has(> div > a[href="https://cafe.naver.com/goodpapacbt/15212"])
