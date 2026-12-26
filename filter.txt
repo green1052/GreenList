@@ -4,31 +4,16 @@
 ! Expires: 1 days
 ! Version: 2026.12.26
 
+#coupang.com$document,removeparam=~/^(itemId|vendorItemId|categoryId|eventCategory|q|pageKey)/
 ||v.kr.kollus.com/err^
 ||whoas.xyz/live/track.js
-comcbt.com##center:has(> div > a[href="https://cafe.naver.com/goodpapacbt/15212"])
-comcbt.com##div:has(> font:has-text(밀양금성컴퓨터학원))
-comcbt.com###gscomad
-arca.live##.together-frame
-||arca.live/together-frame/b/*
-arca.live##.together-side-area:style(width: 250px !important)
-m.dcinside.com##body:style(font-family: "Pretendard" !important)
 ||gpp.krafton.io/game-telemetry
-litt.ly##div:has(> a[href*="www.placea.co.kr"])
-#coupang.com$document,removeparam=~/^(itemId|vendorItemId|categoryId|eventCategory|q|pageKey)/
-||cdn.dak.gg/*/images/popup
-||cdn.dak.gg/portal/images/banner/card_motion.gif
-dak.gg##div:has(> div > #frontpage-popup)
-dak.gg##html:style(overflow: initial !important)
-dak.gg##.right-menus
-poro.gg##.popup-overlay
-poro.gg##.banner
 op.gg##+js(trusted-set-cookie, _ol, ko_KR)
 op.gg##+js(trusted-set-cookie, NEXT_LOCALE, ko)
-||inven.co.kr/common/lib/js/banner_tracker.js
-login.11st.co.kr#@#.c-sns
-wakatime.com##.swing-down-alert:has(h4:has-text(Unlock Premium Features))
 naver.com##+js(set-cookie, NSCS, 2)
 ||prts.plus/ad_mirrorchyan.webp.webp
 prts.plus##a:has(> img[src="/ad_mirrorchyan.webp"])
 ||arca.live/static/assets/js/adult.min.js
+arca.live##.together-frame
+||arca.live/together-frame/b/*
+arca.live##.together-side-area:style(width: 250px !important)
