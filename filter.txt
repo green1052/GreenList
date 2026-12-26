@@ -13,6 +13,7 @@ op.gg##+js(trusted-set-cookie, NEXT_LOCALE, ko)
 naver.com##+js(set-cookie, NSCS, 2)
 ||prts.plus/ad_mirrorchyan.webp.webp
 prts.plus##a:has(> img[src="/ad_mirrorchyan.webp"])
+arca.live##a[class*=vrow]:has(#textad)
 ||arca.live/static/assets/js/adult.min.js
 arca.live##.together-frame
 ||arca.live/together-frame/b/*
